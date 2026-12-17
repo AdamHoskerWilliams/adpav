@@ -1,3 +1,5 @@
+<img src="AW-motif.svg" alt="AW monogram" width="56">
+
 Hi, I’m @adpav
 
 I'm a UI designer interested in the space between design and development.
